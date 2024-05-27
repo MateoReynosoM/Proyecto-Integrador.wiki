@@ -7,7 +7,6 @@
 “ CONTRATO DE CONSTITUCIÓN DE EMPRESA “
 
 Entre:
-
 [Nombre del Socio 1], con DNI [Número], de nacionalidad [Nacionalidad], domiciliado en [Dirección], en adelante "Socio 1",
 y
 [Nombre del Socio 2], con DNI [Número], de nacionalidad [Nacionalidad], domiciliado en [Dirección], en adelante "Socio 2",
@@ -41,7 +40,6 @@ Cualquier controversia derivada del presente contrato será resuelta mediante ar
 
 
 Firma de los Socios:
-
 [Nombre y firma del Socio 1]
 [Nombre y firma del Socio 2]”
 
